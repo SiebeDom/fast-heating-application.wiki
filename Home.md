@@ -4,6 +4,9 @@ Om me bij te scholen heb ik de basis facturatie programma herwerkt.
 Op volgende link vind je al een eerste versie (meest basis versie van het programma, zonder meer geavanceerde zaken).
 Dit om al iets te hebben om over te praten moest je interesse hebben.
 
+Het is zeker nog niet af.
+Het doel is een begin te hebben, zodat je op tijd feedback kan geven om bij te sturen (dat ik niets maak dat niet nuttig is)
+
 Samenwerken met jouw is voor mij een oefening in klanten hebben.
 
 Ik zou het fijn vinden om opnieuw samen te werken (dat jij input geeft).
