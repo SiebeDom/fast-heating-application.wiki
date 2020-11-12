@@ -9,6 +9,9 @@ Het doel is een begin te hebben, zodat je op tijd feedback kan geven om bij te s
 
 Samenwerken met jouw is voor mij een oefening in klanten hebben.
 
+Hieronder een lijst van de componenten die we kunnen gebruiken:
+https://material.angular.io/components/categories
+
 Ik zou het fijn vinden om opnieuw samen te werken (dat jij input geeft).
 
 Voor mij belangrijk:
