@@ -1,1 +1,40 @@
-Welcome to the fast-heating-application wiki!
+Dag nonkel Danny,
+
+Om me bij te scholen heb ik de basis facturatie programma herwerkt.
+Op volgende link vind je al een eerste versie (meest basis versie van het programma, zonder meer geavanceerde zaken).
+Dit om al iets te hebben om over te praten moest je interesse hebben.
+
+Ik zou het fijn vinden om opnieuw samen te werken (dat jij input geeft).
+
+Voor mij belangrijk:
+* In technologie waar ik me in wil bijscholen: een website die op meerdere schermen er goed uitziet
+
+Onderstaande componenten zijn beschikbaar.
+
+Als je zin hebt om je programma in een nieuw kleedje te steken (naar de 21ste eeuw te brengen), laat maar iets weten.
+Indien niet, laat me ook graag iets weten. Geen probleem, mijn hoofdmotivatie is bijscholing, als die bijscholing nog meer voordelen heeft des te beter.
+
+Groeten,
+
+Siebe
+
+Wat is er nu:
+* Een responsive app met basis functionaliteit
+
+Wat wel herwerkt:
+* Volgende en vorige knoppen vervangen door een lijst
+
+Wat moet er gebeuren om hetzelfde te hebben als voorheen:
+* Klant type bedrijf
+* Een credit nota
+* Migratie van de data
+
+Toeters en bellen:
+* Icons gebruiken
+* Thema kleuren gebruiken
+
+Dromen:
+* Meerder factuurlijnen
+
+Twijfels:
+* Wat te doen met adres (in één veld) of splitsen in meerdere velden
