@@ -4,6 +4,8 @@ Om me bij te scholen heb ik de basis facturatie programma herwerkt.
 Op volgende link vind je al een eerste versie (meest basis versie van het programma, zonder meer geavanceerde zaken).
 Dit om al iets te hebben om over te praten moest je interesse hebben.
 
+Samenwerken met jouw is voor mij een oefening in klanten hebben.
+
 Ik zou het fijn vinden om opnieuw samen te werken (dat jij input geeft).
 
 Voor mij belangrijk:
