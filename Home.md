@@ -14,6 +14,12 @@ Onderstaande componenten zijn beschikbaar.
 Als je zin hebt om je programma in een nieuw kleedje te steken (naar de 21ste eeuw te brengen), laat maar iets weten.
 Indien niet, laat me ook graag iets weten. Geen probleem, mijn hoofdmotivatie is bijscholing, als die bijscholing nog meer voordelen heeft des te beter.
 
+Wat is er nu al opgelost:
+* Lege facturen
+
+Wat kan er opgelost worden:
+* Factuurnummer nieuw jaar
+
 Groeten,
 
 Siebe
