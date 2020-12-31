@@ -90,3 +90,11 @@ Keer daarna (optimalisaties):
 Cosmetisch:
 * Apart panel voor contactgegevens
 * Titels springen in 
+
+Wat wil ik leren:
+* Angular
+* Typescript
+* Layout
+* rxjs
+* Testen
+* Visual studio code
