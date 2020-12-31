@@ -1,3 +1,6 @@
+To install:
+Nodejs
+
 To initialize:
 npm install
 
